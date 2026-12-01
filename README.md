@@ -27,6 +27,16 @@ A research prototype that combines medical images and patient context using a lo
 - Evidence and confidence presentation
 - Image localization and heatmaps
 - Input validation and mock-mode support
+  
+### [AI Hackathon Judge Assistant](https://github.com/preetishnithi/Hackathon-Judge-Assistant)
+An AI-powered hackathon submission evaluator that combines project descriptions, screenshots, and PDF documents to produce innovation and technical execution scores with constructive feedback.
+
+- Google Gemini-powered evaluation
+- Gradio-based web interface
+- PDF text extraction with PyMuPDF
+- Screenshot and project description analysis
+- Structured scores and feedback reports
+
 
 ## 🛠️ Technologies
 

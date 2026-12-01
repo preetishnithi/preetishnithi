@@ -30,7 +30,7 @@ A research prototype that combines medical images and patient context using a lo
 
 ## 🛠️ Technologies
 
-**Languages:** Python, SQL, JavaScript, TypeScript  
+**Languages:** Python, SQL 
 **Backend:** FastAPI, SQLAlchemy, REST APIs  
 **Frontend:** React, Next.js, Tailwind CSS  
 **AI/ML:** NLP, Gemini, Ollama, MedGemma  
@@ -41,7 +41,6 @@ A research prototype that combines medical images and patient context using a lo
 - Production-ready machine-learning systems
 - Model evaluation and calibration
 - Secure API design
-- Cloud deployment
 
 ## 📫 Connect
 - [LinkedIn](https://www.linkedin.com/in/preetishnithi/)

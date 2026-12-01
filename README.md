@@ -44,7 +44,7 @@ A research prototype that combines medical images and patient context using a lo
 - Cloud deployment
 
 ## 📫 Connect
-- [LinkedIn](www.linkedin.com/in/preetishnithi)
+- [LinkedIn](https://www.linkedin.com/in/preetishnithi/)
 - [Portfolio](YOUR_PORTFOLIO_URL)
 - [Email](preetishnithi4@gmail.com)
 
